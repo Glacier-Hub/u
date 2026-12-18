@@ -1,0 +1,31 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><meta http-equiv="Content-Security-Policy" content="default-src 'none';script-src 'unsafe-inline';style-src 'unsafe-inline';base-uri 'none';form-action 'none'"><title>U.Verse</title>
+<style>*{box-sizing:border-box}body{margin:0;min-height:100vh;display:grid;place-items:center;background:radial-gradient(ellipse at 25% -10%,#23565866,transparent 56%),radial-gradient(ellipse at 85% 100%,#50365366,transparent 57%),#070e20;color:#ffebc5;text-align:center;font:16px/1.65 system-ui}main{width:min(90vw,430px);padding:24px 0}h1{font:32px Georgia;letter-spacing:.16em;margin:8px}small{color:#ccd2e6}input,button{display:block;width:100%;font:inherit;border:1px solid #eed4a577;border-radius:16px;padding:13px;color:inherit;background:#121f37;text-align:center;margin:14px 0}input{letter-spacing:.1em}button{color:#132131;background:#ffe9c2;cursor:pointer}a{color:#c4d0e2}#note{font-size:14px;min-height:2em}</style></head>
+<body><main>✦<h1>U.Verse</h1><p>载入私人星空</p><small>仅导入文字和设置，照片展示已关闭。解锁后保存在本机，下次直接打开主页即可。</small>
+<form><input type="password" name="private-code" autocomplete="off" autocapitalize="none" spellcheck="false" aria-label="私人导入码" placeholder="输入私人导入码 · 可省略短横线" required><button>解锁并应用到本机</button></form><div id="note" role="status"></div><a href="./">返回主页</a></main>
+<script>
+const encoded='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';
+async function unseal(code){
+ const bytes=Uint8Array.from(atob(encoded),c=>c.charCodeAt(0));
+ const raw=await crypto.subtle.importKey('raw',new TextEncoder().encode(code.toLowerCase().replace(/[\s-]/g,'')),'PBKDF2',false,['deriveKey']);
+ const k=await crypto.subtle.deriveKey({name:'PBKDF2',salt:bytes.slice(0,16),iterations:600000,hash:'SHA-256'},raw,{name:'AES-GCM',length:256},false,['decrypt']);
+ const buf=await crypto.subtle.decrypt({name:'AES-GCM',iv:bytes.slice(16,28)},k,bytes.slice(28));
+ return JSON.parse(new TextDecoder().decode(buf)).data;
+}
+async function install(data){
+ const db=await new Promise((ok,no)=>{const r=indexedDB.open('Universe-1218-Studio-v2',1);r.onupgradeneeded=()=>r.result.createObjectStore('editions');r.onsuccess=()=>ok(r.result);r.onerror=r.onblocked=()=>no()});
+ try{
+ const previous=await new Promise((ok,no)=>{const tx=db.transaction('editions'),s=tx.objectStore('editions'),a=s.get('live'),b=s.get('draft');tx.oncomplete=()=>ok([a.result,b.result]);tx.onabort=no});
+ if(previous.some(Boolean)&&!confirm('本机已有设置。要用这份备份替换当前设置和草稿吗？请先在主页导出需要保留的草稿。'))return false;
+ await new Promise((ok,no)=>{const tx=db.transaction('editions','readwrite'),s=tx.objectStore('editions');for(const [i,name] of ['live','draft'].entries())s.put({...data,photos:previous[i]?.photos||[]},name);tx.oncomplete=ok;tx.onabort=no});
+ return true
+ }finally{db.close()}
+}
+const form=document.querySelector('form'),field=document.querySelector('input'),btn=document.querySelector('button'),note=document.querySelector('#note');
+form.onsubmit=async e=>{
+ e.preventDefault();if(btn.disabled)return;
+ btn.disabled=true;note.textContent='正在解锁…';let data;
+ try{data=await unseal(field.value);field.value='';if(await install(data)){location.replace('./');return}note.textContent='已取消，原设置保留。'}
+ catch{note.textContent=data?'未能保存，请检查浏览器存储权限与空间。':'解锁失败，请检查导入码。'}
+ finally{btn.disabled=false}
+}
+</script></body></html>
